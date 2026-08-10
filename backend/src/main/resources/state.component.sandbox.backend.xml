@@ -1,0 +1,11 @@
+<idea-plugin>
+    <dependencies>
+        <module name="intellij.platform.backend"/>
+        <module name="intellij.platform.kernel.backend"/>
+        <module name="state.component.sandbox.shared"/>
+    </dependencies>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <iconProvider implementation="state.component.sandbox.backend.MyIconProvider"/>
+    </extensions>
+</idea-plugin>
